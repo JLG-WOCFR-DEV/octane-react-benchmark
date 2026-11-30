@@ -1,0 +1,206 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Rapport V0.6</title><style>body{font:16px system-ui;max-width:1100px;margin:auto;padding:30px;background:#f8fafc}pre{background:white;padding:20px;border-radius:16px;overflow:auto}</style><h1>React vs Octane V0.6</h1><p>Rapport consolidé généré le 28/07/2026 02:10:11.</p><pre>[
+  {
+    "framework": "octane",
+    "size": 1000,
+    "samples": [
+      40.848565000000235,
+      45.141915000000154,
+      68.90561499999967,
+      73.83990099999937,
+      76.56185299999925,
+      76.79533000000083,
+      92.10127600000123
+    ],
+    "median": 73.83990099999937
+  },
+  {
+    "framework": "octane",
+    "size": 10000,
+    "samples": [
+      43.01639900000009,
+      76.82650499999727,
+      87.23447099999976,
+      87.79001199999766,
+      88.76330800000142,
+      94.28311300000132,
+      106.99557500000083
+    ],
+    "median": 87.79001199999766
+  },
+  {
+    "framework": "octane",
+    "size": 100000,
+    "samples": [
+      103.18769400000019,
+      114.23134699999719,
+      123.0254700000005,
+      139.24670600000172,
+      152.20318699999916,
+      178.41384499999913,
+      210.01839599999948
+    ],
+    "median": 139.24670600000172
+  },
+  {
+    "framework": "octane",
+    "size": 50000,
+    "samples": [
+      85.73663900000247,
+      88.78474700000152,
+      90.63635399999839,
+      91.97681499999817,
+      95.68609599999763,
+      107.94610499999908,
+      109.24473999999827
+    ],
+    "median": 91.97681499999817
+  },
+  {
+    "framework": "octane",
+    "dom": {
+      "documents": 4,
+      "nodes": 1906,
+      "jsEventListeners": 47
+    },
+    "metrics": {
+      "Timestamp": 1558.45607,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 4,
+      "Frames": 1,
+      "JSEventListeners": 47,
+      "LayoutObjects": 871,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 1906,
+      "Resources": 237,
+      "ContextLifecycleStateObservers": 10,
+      "V8PerContextDatas": 4,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 4,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 2,
+      "ArrayBufferContents": 2,
+      "LayoutCount": 0,
+      "RecalcStyleCount": 0,
+      "LayoutDuration": 0,
+      "RecalcStyleDuration": 0,
+      "DevToolsCommandDuration": 0.000014,
+      "ScriptDuration": 0,
+      "V8CompileDuration": 0,
+      "TaskDuration": 0.000107,
+      "TaskOtherDuration": 0.000093,
+      "ThreadTime": 0.00019,
+      "ProcessTime": 0.97,
+      "JSHeapUsedSize": 30172008,
+      "JSHeapTotalSize": 53608448,
+      "FirstMeaningfulPaint": 0,
+      "DomContentLoaded": 1557.82669,
+      "NavigationStart": 1555.532675
+    }
+  },
+  {
+    "framework": "react",
+    "size": 1000,
+    "samples": [
+      58.866799999999785,
+      75.16998299999977,
+      79.09114100000079,
+      80.26148600000124,
+      82.93707499999982,
+      104.26601299999857,
+      108.54673199999888
+    ],
+    "median": 80.26148600000124
+  },
+  {
+    "framework": "react",
+    "size": 10000,
+    "samples": [
+      48.79421799999909,
+      54.25588699999935,
+      84.93751299999894,
+      85.67569399999957,
+      86.22287400000096,
+      87.34495600000082,
+      98.60669099999905
+    ],
+    "median": 85.67569399999957
+  },
+  {
+    "framework": "react",
+    "size": 100000,
+    "samples": [
+      110.06210999999894,
+      112.50288600000204,
+      116.94190300000264,
+      143.44472400000086,
+      154.6843880000015,
+      155.20934900000066,
+      177.76645500000086
+    ],
+    "median": 143.44472400000086
+  },
+  {
+    "framework": "react",
+    "size": 50000,
+    "samples": [
+      99.40042999999969,
+      101.80375900000035,
+      124.70852700000069,
+      139.7173240000011,
+      155.6971880000001,
+      167.20474599999943,
+      196.636262
+    ],
+    "median": 139.7173240000011
+  },
+  {
+    "framework": "react",
+    "dom": {
+      "documents": 1,
+      "nodes": 1487,
+      "jsEventListeners": 202
+    },
+    "metrics": {
+      "Timestamp": 1529.859245,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 1,
+      "Frames": 1,
+      "JSEventListeners": 202,
+      "LayoutObjects": 867,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 1487,
+      "Resources": 11,
+      "ContextLifecycleStateObservers": 5,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 0,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 1,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 2,
+      "ArrayBufferContents": 1,
+      "LayoutCount": 0,
+      "RecalcStyleCount": 0,
+      "LayoutDuration": 0,
+      "RecalcStyleDuration": 0,
+      "DevToolsCommandDuration": 0.000012,
+      "ScriptDuration": 0,
+      "V8CompileDuration": 0,
+      "TaskDuration": 0.000015,
+      "TaskOtherDuration": 0.000003,
+      "ThreadTime": 0.000053,
+      "ProcessTime": 0.8,
+      "JSHeapUsedSize": 31281276,
+      "JSHeapTotalSize": 60477440,
+      "FirstMeaningfulPaint": 0,
+      "DomContentLoaded": 1529.155409,
+      "NavigationStart": 1528.13939
+    }
+  }
+]</pre>

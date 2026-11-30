@@ -1,0 +1,6 @@
+{
+  "plugins": ["react", "typescript", "unicorn", "oxc"],
+  "categories": { "correctness": "error", "suspicious": "warn" },
+  "rules": { "react/react-in-jsx-scope": "off" },
+  "ignorePatterns": ["**/dist/**", "**/reports/**"]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "octane-react-benchmark-v0.6",
+  "version": "0.6.0",
+  "private": true,
+  "scripts": {
+    "dev": "corepack pnpm --parallel --filter @benchmark/react --filter @benchmark/octane dev",
+    "build": "corepack pnpm --filter @benchmark/react build && corepack pnpm --filter @benchmark/octane build",
+    "lint": "oxlint .",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check .",
+    "test:e2e": "playwright test",
+    "benchmark": "playwright test tests/benchmark.spec.ts tests/performance.spec.ts",
+    "report:bundle": "node scripts/bundle-report.mjs",
+    "report": "node scripts/consolidate-report.mjs",
+    "check": "corepack pnpm lint && corepack pnpm format:check && corepack pnpm build && corepack pnpm test:e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.12.1",
+    "@playwright/test": "1.62.0",
+    "oxfmt": "0.61.0",
+    "oxlint": "1.76.0",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "packageManager": "pnpm@11.17.0"
+}

@@ -1,0 +1,16 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  font-family: Inter, system-ui, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+body {
+  margin: 0;
+}
+button,
+input,
+select {
+  font: inherit;
+}

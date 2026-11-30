@@ -1,0 +1,24 @@
+{
+  "name": "@benchmark/octane",
+  "version": "0.6.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@benchmark/shared": "workspace:*",
+    "@octanejs/base-ui": "0.1.15",
+    "@octanejs/stylex": "0.1.16",
+    "@octanejs/tanstack-query": "0.1.16",
+    "@octanejs/tanstack-router": "0.1.16",
+    "@octanejs/tanstack-virtual": "0.1.14",
+    "octane": "0.1.17"
+  },
+  "devDependencies": {
+    "@octanejs/vite-plugin": "0.1.17",
+    "typescript": "7.0.2",
+    "vite": "8.1.5"
+  }
+}

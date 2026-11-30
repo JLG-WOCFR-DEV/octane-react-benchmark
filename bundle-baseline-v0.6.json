@@ -1,0 +1,30 @@
+{
+  "react": [
+    {
+      "file": "index-BdDCG2Do.js",
+      "bytes": 397859,
+      "gzip": 123444,
+      "brotli": 107385
+    },
+    {
+      "file": "index-Bla0qw8b.css",
+      "bytes": 2752,
+      "gzip": 997,
+      "brotli": 820
+    }
+  ],
+  "octane": [
+    {
+      "file": "index-DZBttNa9.js",
+      "bytes": 347400,
+      "gzip": 107924,
+      "brotli": 94239
+    },
+    {
+      "file": "index-olr1X1p5.css",
+      "bytes": 1967,
+      "gzip": 957,
+      "brotli": 800
+    }
+  ]
+}
