@@ -1,23 +1,35 @@
-# React vs Octane V0.6
+<!-- readme-explicatif-fr -->
 
-Projet autonome complet : React, Octane, shadcn-style components, Base UI, StyleX, TanStack Query, Router et Virtual, Oxlint, Oxfmt, Playwright, axe-core, CDP, CI et rapports.
+# Octane et React · Comparer deux interfaces équivalentes
 
-## Installation
+Comparer deux implémentations de la même interface sous un protocole reproductible et consulter le rapport HTML.
 
-```bash
-corepack enable
-corepack pnpm install
-corepack pnpm exec playwright install chromium
-```
+*Version documentée sur la branche `main`, révision `f2d1cdd0`.*
 
-## Utilisation
+![Rapport HTML consolidé fourni avec le benchmark, ouvert dans Chrome.](docs/readme/01-apercu.webp)
 
-```bash
-corepack pnpm dev
-corepack pnpm check
-corepack pnpm benchmark
-corepack pnpm report:bundle
-corepack pnpm report
-```
+*Rapport HTML consolidé fourni avec le benchmark, ouvert dans Chrome.* [Source](https://github.com/JLG-WOCFR-DEV/octane-react-benchmark/blob/f2d1cdd00f783e9e7417fbe36ac50438f232d41e/benchmark-report-v0.6.html)
 
-React : http://localhost:5173. Octane : http://localhost:5174.
+## L’idée centrale
+
+Un benchmark gagne à partager les données et le scénario. Les métriques mesurent des parcours, navigateurs et conditions déterminés. L’écart peut venir de plusieurs couches, dont le scheduler UI, la gestion des requêtes ou la virtualisation.
+
+## Suivre le code
+
+- [`benchmark-report-v0.6.html`](https://github.com/JLG-WOCFR-DEV/octane-react-benchmark/blob/f2d1cdd00f783e9e7417fbe36ac50438f232d41e/benchmark-report-v0.6.html)
+- [`packages/shared/src/index.ts`](https://github.com/JLG-WOCFR-DEV/octane-react-benchmark/blob/f2d1cdd00f783e9e7417fbe36ac50438f232d41e/packages/shared/src/index.ts)
+- [`apps/octane/package.json`](https://github.com/JLG-WOCFR-DEV/octane-react-benchmark/blob/f2d1cdd00f783e9e7417fbe36ac50438f232d41e/apps/octane/package.json)
+- [`apps/react/package.json`](https://github.com/JLG-WOCFR-DEV/octane-react-benchmark/blob/f2d1cdd00f783e9e7417fbe36ac50438f232d41e/apps/react/package.json)
+
+## Stack technique
+
+Octane, React, TypeScript, Vite, TanStack, StyleX, Playwright, axe-core et CDP.
+
+## Essayer
+
+Démarrer les deux applications, reproduire le même parcours et comparer avec le rapport existant. Comparer séparément les résultats d’accessibilité et de performance.
+
+## Pour aller plus loin
+
+- [Guide d’origine](README-GUIDE.md)
+- [Tutoriel Nodevember de yapitw, modèle éditorial](https://github.com/yapitw/nodevember/blob/main/2026/day02-furniture-v3-corner/tutorial/README.md)
